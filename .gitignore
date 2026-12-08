@@ -1,0 +1,10 @@
+# Chave privada do laboratorio e artefatos gerados
+malware/test_files/laboratorio/chave.key
+malware/test_files/laboratorio/criptografados/
+malware/test_files/laboratorio/restaurados/
+malware/test_files/laboratorio/keylogger/
+malware/test_files/laboratorio/MENSAGEM_DE_RESGATE_SIMULADA.txt
+__pycache__/
+*.py[cod]
+.venv/
+venv/
