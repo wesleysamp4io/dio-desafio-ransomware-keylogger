@@ -26,7 +26,7 @@ A especialização ensina o agente a analisar vulnerabilidades antes de sugerir 
    git clone https://github.com/wesleysamp4io/dio-desafio-ransomware-keylogger.git
    cd dio-desafio-ransomware-keylogger
    ```
-3. Inicie o Hermes a partir dessa pasta, seguindo o comando da instalação. O harness deve ser aberto na raiz do projeto para ler as instruções, persona, conhecimento e skill.
+3. No mesmo terminal, ainda dentro da pasta do projeto, execute `hermes`. O harness deve ser aberto na raiz para ler `AGENTS.md`, persona, conhecimento e skills. Consulte a [interface CLI oficial](https://hermes-agent.nousresearch.com/docs/user-guide/cli) se precisar de ajuda.
 4. Peça ao agente para analisar `appsec-lab/app_vulneravel.py` e comparar com `appsec-lab/app.py`.
 
 ## Como executar o laboratório de SQL Injection
